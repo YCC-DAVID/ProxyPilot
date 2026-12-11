@@ -1,0 +1,50 @@
+[
+  {
+    "file": "simple-pick.mp4",
+    "task": "Simple pick",
+    "source_attachment": "01d6de07-81d2-4a64-9320-e9560a75e4f0-6cd3866f-eb4a-4bc4-8964-1cd67225353b-mp4.mp4",
+    "duration_seconds": 98.76666666666667,
+    "width": 1280,
+    "height": 720,
+    "has_audio": false,
+    "sha256": "e1fe405732829f49c7c80578181fbc2fc81f0d3441b91abcb31a308c42b670e5",
+    "poster_source_seconds": 54,
+    "processing": "Unmodified byte-for-byte copy of the supplied edited video; JPEG poster decoded on CPU."
+  },
+  {
+    "file": "tape-hanging.mp4",
+    "task": "Tape hanging",
+    "source_attachment": "01d6de07-81d2-4a64-9320-e9560a75e4f0-23737331-2737-4328-9151-3751b1b3a36b-mp4.mp4",
+    "duration_seconds": 28.5,
+    "width": 1280,
+    "height": 720,
+    "has_audio": false,
+    "sha256": "e571612457370721b01e656db379de046119c0721dda8cf650ee70060a23233b",
+    "poster_source_seconds": 16.666666667,
+    "processing": "Unmodified byte-for-byte copy of the supplied edited video; JPEG poster decoded on CPU."
+  },
+  {
+    "file": "item-sorting.mp4",
+    "task": "Item sorting",
+    "source_attachment": "01d6de07-81d2-4a64-9320-e9560a75e4f0-d01d433a-1032-45f7-b55d-31a56d9cd31c-mp4.mp4",
+    "duration_seconds": 41.7,
+    "width": 1280,
+    "height": 720,
+    "has_audio": false,
+    "sha256": "99895e11c288407d1c7b622b9c54b324f5fcd14b7884c99f52ccf5ccfc5f6038",
+    "poster_source_seconds": 33.333333333,
+    "processing": "Unmodified byte-for-byte copy of the supplied edited video; JPEG poster decoded on CPU."
+  },
+  {
+    "file": "tool-storage.mp4",
+    "task": "Tool storage",
+    "source_attachment": "01d6de07-81d2-4a64-9320-e9560a75e4f0-9a474ca3-990e-460d-adf0-5bf61e5bce6a-mp4.mp4",
+    "duration_seconds": 38.666666666666664,
+    "width": 1280,
+    "height": 720,
+    "has_audio": false,
+    "sha256": "0622e01b604025c5bb29af04837be6de3ce009a9d58748235df168af6a2a55f4",
+    "poster_source_seconds": 33.333333333,
+    "processing": "Unmodified byte-for-byte copy of the supplied edited video; JPEG poster decoded on CPU."
+  }
+]

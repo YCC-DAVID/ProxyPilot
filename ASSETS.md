@@ -20,18 +20,16 @@ Original embedded RGB images and their PDF soft masks are decoded together into 
 
 ## Additional demonstration assets
 
-These assets come from the owner's existing research workspace. They are separate execution recordings, not automatically assigned to a quantitative cohort.
+The physical demonstration section directly embeds four edited videos supplied by the author. Each MP4 is copied byte for byte, preserving the existing condition labels, subtitles, redactions, frame timing, and playback speed. Each JPEG poster is a decoded frame from its corresponding video. SHA256 hashes, source filenames, and poster timestamps are recorded in `assets/video/manifest.json`.
 
 | Website asset | Source within the research workspace |
 | --- | --- |
-| `simple-pick.png` | `result/g1_simple_pick_video_20261122/simple_pick_compact_front_6frames.png` |
-| `hang-tape.png` | `result/g1_hang_video_20261122/hang_tape_clean_left_right_6frames.png` |
-| `sorting.png` | `result/g1_sorting_video_20261122/sorting_clean_patch_comparison_6frames_redacted.png` |
-| `tool-storage.png` | `result/supplementary_material/figures/physical/tool.png` |
-| `demo-poster.png` | `result/g1_simple_pick_video_20261122/redaction/full_54.png` |
-| `video/simple-pick.mp4` | `result/g1_simple_pick_video_20261122/redaction/simple_pick_edited_embodyx_redacted.mp4` |
+| `video/simple-pick.mp4` | Author attachment `01d6de07…6cd3866f-eb4a-4bc4-8964-1cd67225353b-mp4.mp4` |
+| `video/tape-hanging.mp4` | Author attachment `01d6de07…23737331-2737-4328-9151-3751b1b3a36b-mp4.mp4` |
+| `video/item-sorting.mp4` | Author attachment `01d6de07…d01d433a-1032-45f7-b55d-31a56d9cd31c-mp4.mp4` |
+| `video/tool-storage.mp4` | Author attachment `01d6de07…9a474ca3-990e-460d-adf0-5bf61e5bce6a-mp4.mp4` |
 
-The prepared video is 98.77 seconds long with no audio. Sorting includes both unsuccessful and successful patch-present trials. Execution rows are not synchronized.
+The videos are 98.77, 28.50, 41.70, and 38.67 seconds long, respectively; all have no audio track. The tape-hanging, sorting, and tool-storage edits label their content as 2× playback and separate executions. The displayed sorting edit contains the clean execution and patch trial A. These qualitative videos are not automatically assigned to a quantitative cohort. Previously used storyboard images remain in the asset archive but are no longer displayed as an image-switching gallery.
 
 ## Reporting scope
 
