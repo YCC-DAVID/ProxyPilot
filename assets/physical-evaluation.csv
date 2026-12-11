@@ -1,0 +1,4 @@
+platform,policy,condition,patch_size_cm,successful_trials,total_trials,task_success_rate_percent,attack_induced_failures,clean_success_denominator,paired_asr_percent
+Unitree G1,pi,Original,,8,10,80.0,,,
+Unitree G1,pi,Small patch,6,5,10,50.0,3,8,37.5
+Unitree G1,pi,Large patch,10,4,10,40.0,4,8,50.0
